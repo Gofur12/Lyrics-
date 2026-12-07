@@ -1,20 +1,22 @@
 # LyricsZymu Mobile 1.3
 
-Reconstructed source project for the Minecraft Fabric mod targeting Minecraft 1.21.11.
+Reconstruction project for the Minecraft Fabric mod targeting Minecraft 1.21.11.
 
-## Project status
+## Repository status
 
-- Java sources were decompiled from the supplied mod JAR using Vineflower 1.12.0.
-- The reconstruction contains decompiled Java, original compiled classes, and mod resources.
-- Gradle project scaffolding is included, but a successful build has **not** yet been verified.
-- Some Minecraft references remain in intermediary naming (for example, `class_310`); Yarn mapping migration and compile fixes are still required.
+This repository currently contains initial Gradle scaffolding and reconstruction notes. The decompiled Java source tree, original compiled classes, and mod resources have **not yet been committed** here.
 
-## Build environment
+The Java source archive was produced separately from the supplied mod archive using Vineflower 1.12.0. Decompiled source may contain intermediary Minecraft identifiers (for example, `class_310`) and is not guaranteed to compile without mapping migration and fixes.
+
+## Target environment
 
 - Java 21
 - Minecraft 1.21.11
-- Fabric Loader / Fabric API / Loom versions are recorded in the Gradle files.
+- Fabric Loader and Fabric API versions are provisionally recorded in `gradle.properties`.
+- Loom version is provisionally recorded in `build.gradle`.
 
-## Important
+## Build status
 
-This is a source reconstruction, not yet a verified, reproducible build. See `BUILD-NOTES.md` for known limitations once the project archive is added.
+A clean Gradle build has **not** been verified. Dependency/plugin versions and mappings must be validated, then the source and resources added before a meaningful build can be run.
+
+See [BUILD-NOTES.md](BUILD-NOTES.md) for the next required steps.
